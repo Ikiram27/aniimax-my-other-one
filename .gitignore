@@ -1,0 +1,33 @@
+# Rust build and analysis artifacts
+debug
+target
+**/*.rs.bk
+*.pdb
+**/mutants.out*/
+
+# Local research, temporary outputs and credentials
+game-data-review/
+game-evidence/
+private-development/
+*.xlsx
+*.log
+*.tmp
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python bytecode
+__pycache__/
+
+# Local development files
+node_modules/
+.venv/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Generated WebAssembly files
+/web/pkg/
